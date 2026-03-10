@@ -24,12 +24,12 @@ import "./styles.css";
  * If you don't have one of the social sites listed, leave it as an empty string.
  */
 const siteProps = {
-  name: "Alexandrie Grenier",
-  title: "Web Designer & Content Creator",
-  email: "alex@example.com",
-  gitHub: "microsoft",
+  name: "Rashmi Singh",
+  title: "AI Developer",
+  email: "rashmisingh.vhits@gmail.com",
+  gitHub: "rashmi-vhits",
   instagram: "microsoft",
-  linkedIn: "satyanadella",
+  linkedIn: "rashmii-singh",
   medium: "",
   twitter: "microsoft",
   youTube: "Code",
